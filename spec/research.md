@@ -76,7 +76,7 @@ Meta's own pages and Pintu's own records count as verified.
   no scope question arises.
 
 ## Deploy context (Pintu's standing facts)
-- Render new account (pksharmagh4@gmail.com, Google sign-in) already hosts
+- Render account already hosts
   4 services; free tier = 750 instance-hours/month/account. Strategy:
   single service, NO keepalive cron (sleeps when idle, wakes on visit) —
   consistent with the retire-don't-repoint decision on the old crons.
