@@ -1,6 +1,6 @@
 # LiveDocs Meta
 
-**Meta Global AI Developer Hackathon 2026 · Indie track · Entry by Pintu Kumar**
+**Meta Global AI Developer Hackathon 2026 · Indie track · Entry by the maintainer**
 
 An AI research assistant that compares libraries and tools using **live**
 evidence — every claim backed by a fetched source, and every citation

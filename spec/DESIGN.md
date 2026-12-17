@@ -110,7 +110,7 @@ in code; the LLM only writes wording and verdicts.
    de-risked by Slice 1's throwaway probe (deleted after); fallback is
    chat synthesis + direct-fetch verification only, with grounding
    citations dropped but quote verification kept.
-2. API key / credits / rules acceptance still pending on Pintu (T-0) —
+2. API key / credits / rules acceptance still pending on the maintainer (T-0) —
    de-risked by making T-0 the first task (Oct 26–27) and by the
    pay-as-you-go fallback with a $5 budget log if credits don't land.
 3. Oct 31 blackout compresses the schedule against a hard Nov 4
@@ -119,7 +119,7 @@ in code; the LLM only writes wording and verdicts.
    to mechanical-only verification (badge wording changes, spec updated
    first).
 
-## Interim provider (approved 2026-10-26 — Pintu's "different api key" go)
+## Interim provider (approved 2026-10-26 — the maintainer's "different api key" go)
 - Decision: Slice 2 is built NOW on FastRouter (OpenAI-compatible
   `/chat/completions`, base `https://api.fastrouter.ai/api/v1`, model
   `openai/gpt-5.2` — both verified live 2026-10-26 with a tiny call,
@@ -145,12 +145,12 @@ in code; the LLM only writes wording and verdicts.
   (backend/src/fetching.ts) is DELETED, not a fallback; the UI
   "Interim provider" note is replaced by a Meta provider label.
   Verification (T-5) and archive/history (T-6) are built on Meta.
-  Remaining before T-7: adversarial QA pass + Pintu browser
+  Remaining before T-7: adversarial QA pass + the maintainer browser
   confirmation (M-3 remainder, parent steps).
 - Interim key handling: FastRouter key 1 read from Doppler (muse/dev)
   at server start, transiently, never written to disk or printed.
   Note: this is a NEW use of that key (prior scopes: LiveDocs apps,
-  TasteRoute, VulnIntel fallback, HackerRank check) — Pintu's
+  TasteRoute, VulnIntel fallback, HackerRank check) — the maintainer's
   "different api key" go authorizes it; he can veto the choice.
 
 ## Known limitation — entity resolution can pick an adjacent repo (QA S1–S4, 2026-10-26)

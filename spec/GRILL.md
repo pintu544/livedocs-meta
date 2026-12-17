@@ -4,7 +4,7 @@ Pre-build interrogation. Answers locked 2026-10-26. Nothing important stays
 ambiguous when implementation starts.
 
 ## Q1 — Completion evidence
-The ONE demo that proves it works: in a browser, Pintu (or a judge) types
+The ONE demo that proves it works: in a browser, the maintainer (or a judge) types
 "React Query vs SWR", watches a live reasoning trace, and gets a report
 where EVERY claim carries a clickable source link AND a verification badge
 (Verified / Needs review) with the quoted excerpt behind it — plus a
@@ -16,7 +16,7 @@ Markdown evidence export, demoed in-browser and on a 2–3 min video.
 
 ## Q2 — Stack and layout
 **Answer:** Fresh public repo `pintu544/livedocs-meta` (name tentative,
-Pintu confirms at scaffold). TypeScript Express backend + React + Vite
+The maintainer confirms at scaffold). TypeScript Express backend + React + Vite
 frontend, one repo, backend serves `frontend/dist` (same proven pattern as
 prior LiveDocs). Node 20+. No monorepo tooling, no database.
 
@@ -77,8 +77,8 @@ is less documented for this use, and Spark is what the application
 promised. Llama open-weights rejected: retired API, weaker Meta-tooling
 score.
 
-## Q10 — What is Pintu-only, and what blocks the build?
-**Answer:** Pintu-only: (1) accept Official Rules in the Cerebral Valley
+## Q10 — What is owner-only, and what blocks the build?
+**Answer:** owner-only: (1) accept Official Rules in the Cerebral Valley
 portal, (2) create the Meta Model API key at dev.meta.ai and confirm
 credits, (3) record the demo video, (4) file the submission. (1)+(2)
 block Slice 1's live probe — they are T-0 and must land Oct 26–27.

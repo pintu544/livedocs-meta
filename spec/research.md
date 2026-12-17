@@ -1,13 +1,13 @@
 # Research — Meta LiveDocs rebuild (Meta Global AI Developer Hackathon)
 
 Researched 2026-10-26 (IST). Third-party summaries are marked as such; only
-Meta's own pages and Pintu's own records count as verified.
+Meta's own pages and the maintainer's own records count as verified.
 
-## Event (verified from Pintu's own application record + third-party summaries)
+## Event (verified from the maintainer's own application record + third-party summaries)
 - Meta Global AI Developer Hackathon, hosted by Meta + Cerebral Valley. $1M
   prize pool, 20,000-participant cap, free if selected, virtual, worldwide.
-- Indie developer track (Pintu, solo). Themes: "Build for Your World" /
-  "Push the Frontier" — Pintu's application declared Build for Your World.
+- Indie developer track (the maintainer, solo). Themes: "Build for Your World" /
+  "Push the Frontier" — the maintainer's application declared Build for Your World.
 - Build window Oct 26 – Nov 4, 2026. Submissions due **Nov 4, 21:00 ET
   (= Nov 5, 07:30 IST, verified by date conversion)**.
 - Judging Nov 4–8, finals Nov 9 (third-party reports conflict on Nov 9 vs
@@ -17,7 +17,7 @@ Meta's own pages and Pintu's own records count as verified.
   works; "Use of Meta AI Tooling" ~25% of score; demo + demo video ~25%.
   Demo video length unstated in pre-rules reporting.
 - Selected participants must accept the Official Rules in the portal
-  (Pintu-only step, still to confirm done).
+  (owner-only step, still to confirm done).
 - Submission form fields were not public as of Oct 17 reporting — read the
   live form when it opens and adapt the submission checklist.
 
@@ -58,7 +58,7 @@ Meta's own pages and Pintu's own records count as verified.
   returned 403 on text fetch Oct 26 — it is legacy Llama docs, not the
   Muse Model API docs. No Llama open-weights models in this build.
 
-## Prior art (Pintu's own work — concept reference only, NOT copied)
+## Prior art (the maintainer's own work — concept reference only, NOT copied)
 - LiveDocs Research Agent (All Day AI BUILD track, team repo
   CommunityHackathons/adai26-team-002): Node backend + frontend, plan →
   research (SerpApi + GitHub) → reflect → synthesize → report, SSE
@@ -75,7 +75,7 @@ Meta's own pages and Pintu's own records count as verified.
   entirely (Meta grounding + free GitHub API + direct page fetches), so
   no scope question arises.
 
-## Deploy context (Pintu's standing facts)
+## Deploy context (the maintainer's standing facts)
 - Render account already hosts
   4 services; free tier = 750 instance-hours/month/account. Strategy:
   single service, NO keepalive cron (sleeps when idle, wakes on visit) —
@@ -85,7 +85,7 @@ Meta's own pages and Pintu's own records count as verified.
   TokenTrace submission deadline (17:00 IST). No Meta work scheduled Oct 31.
 
 ## Key check 2026-10-26 ~08:12 IST (probe attempt, billing-blocked)
-- Pintu sent a Meta Model API key in chat; it was used transiently for
+- The maintainer sent a Meta Model API key in chat; it was used transiently for
   this check only, unset immediately after, and NOT stored anywhere by
   Muse (no file, no memory value, no Doppler write).
 - Result: the key AUTHENTICATES (not an invalid-key error) but every
@@ -93,7 +93,7 @@ Meta's own pages and Pintu's own records count as verified.
   failed, the team must resolve a billing issue first, via the
   dev.meta.ai/billing page. The $150 credits are therefore NOT yet
   active on this key — claiming/activating them (or otherwise resolving
-  billing) in Pintu's own browser is a precondition for T-1 and Slice 2.
+  billing) in the maintainer's own browser is a precondition for T-1 and Slice 2.
 - T-1 probe NOT run: blocked on billing, not on the key. Re-run after
   billing resolves. For Slice 2 the key still needs a home in Doppler
   (muse/dev, MODEL_API_KEY).
@@ -106,15 +106,15 @@ Meta's own pages and Pintu's own records count as verified.
   system-generated instruction is the API error itself: resolve
   billing at dev.meta.ai/billing (team link from the error). So
   activation = completing billing verification on that page in
-  Pintu's own browser; what it asks (card or not) is unverified
+  The maintainer's own browser; what it asks (card or not) is unverified
   until he opens it. Fallback if the page shows no credit path:
   organizers via the Oct 27–Nov 4 office hours.
 
-## Billing page update 2026-10-26 ~08:26 IST (Pintu first-hand)
+## Billing page update 2026-10-26 ~08:26 IST (the maintainer first-hand)
 - The billing page ASKS FOR A PAYMENT METHOD. The card requirement is
   confirmed by the page itself — no doc stated it.
 - Whether the $150 credits auto-apply after adding the card is
-  UNVERIFIED. Card decision is Pintu's alone, in his own browser;
+  UNVERIFIED. Card decision is the maintainer's alone, in his own browser;
   Muse never touches card details.
 - Exposure framing (SPEC NFR-4): build + demo + judging budgeted under
   $5 at Standard pricing, so worst case (credits never land) is a few

@@ -2,15 +2,15 @@
 
 Ordered checklist. One task = one verifiable unit. Check off only when
 acceptance criteria pass. Slices close only after an adversarial QA pass
-(fresh subagent, criticals fixed) + Pintu's confirmation in the browser.
+(fresh subagent, criticals fixed) + the maintainer's confirmation in the browser.
 Oct 31 is a blackout day (Paytm offline + TokenTrace deadline) — no
 Meta tasks scheduled that day. Submission target: Nov 3 EOD IST (early
 against the Nov 4, 21:00 ET / Nov 5, 07:30 IST deadline).
 
 ## Slice 1 — Prove the Meta API works (Oct 26–27)
-- [ ] T-0: Pintu-only portal steps: accept Official Rules, create Meta
+- [ ] T-0: owner-only portal steps: accept Official Rules, create Meta
       Model API key at dev.meta.ai, confirm credits/Discord state.
-      Done means: Pintu confirms key created (value never shared in
+      Done means: the maintainer confirms key created (value never shared in
       chat) + rules accepted. Unblocks: T-1.
 - [x] T-1: Throwaway probe (DELETED after): one Responses call with
       web_search + one Chat Completions structured-JSON call, log the
@@ -49,11 +49,11 @@ against the Nov 4, 21:00 ET / Nov 5, 07:30 IST deadline).
       DONE 2026-10-26 on the INTERIM provider: 12 claims, 0 with
       missing/invalid sources; deterministic ranking (adoption 50% +
       health 50%), LLM wording only. Repo commit 4348b20.
-- [x] QA gate S2: adversarial QA subagent on Slice 2 + Pintu browser
+- [x] QA gate S2: adversarial QA subagent on Slice 2 + the maintainer browser
       confirmation before Slice 3.
       DONE 2026-10-26: QA verdict "not safe as-is" → fixes in 82e4dd4
       (B1 MODEL_API_KEY routing, S5 generic errors, verdict + discovery
-      honesty labels, DESIGN.md disclosure) → Pintu confirmed Slice 2
+      honesty labels, DESIGN.md disclosure) → the maintainer confirmed Slice 2
       closed 09:40 IST.
 
 ## Slice 3 — Verification + evidence archive (Nov 1–2)
@@ -74,7 +74,7 @@ against the Nov 4, 21:00 ET / Nov 5, 07:30 IST deadline).
       verified against the real M-3 report (101 lines, all required
       sections incl. web-grounded markers); history round-trip
       JSON-identical. QA gate S3 still open (parent).
-- [ ] QA gate S3: adversarial QA subagent on Slice 3 + Pintu browser
+- [ ] QA gate S3: adversarial QA subagent on Slice 3 + the maintainer browser
       confirmation before Slice 4.
 
 ## Slice 4 — Deploy + submit (Nov 3–4)
@@ -86,14 +86,14 @@ against the Nov 4, 21:00 ET / Nov 5, 07:30 IST deadline).
       does NOT activate Meta): LLM_BASE_URL=https://api.meta.ai/v1,
       LLM_MODEL=muse-spark-1.3, MODEL_API_KEY. Health with only the
       key set reports provider none + an envWarning, not Meta.
-- [ ] T-8: Pintu-only: 2–3 min demo video (recorded warm), read live
+- [ ] T-8: owner-only: 2–3 min demo video (recorded warm), read live
       submission form, adapt checklist if fields differ from spec.
       Done means: video file ready + form fields confirmed.
 - [ ] T-9: File submission on the Cerebral Valley portal before Nov 4,
       21:00 ET; verify SUBMITTED state on fresh reload.
       Done means: portal shows submitted; submission summary saved to
       spec/submission.md.
-- [ ] QA gate S4: final adversarial QA pass + Pintu's pre-submission
+- [ ] QA gate S4: final adversarial QA pass + the maintainer's pre-submission
       review (projected score vs bar + clarity check) before T-9 files.
 
 ## Migration — when the Meta key activates (any time after billing clears)
@@ -123,11 +123,11 @@ against the Nov 4, 21:00 ET / Nov 5, 07:30 IST deadline).
       docs, SWR docs); backend/src/fetching.ts DELETED; the UI
       "Interim provider" note is replaced by a Meta provider label.
 - [ ] M-3: Full re-verification: re-run T-3/T-4/T-5/T-6 live against
-      Meta + adversarial QA pass + Pintu browser confirmation.
+      Meta + adversarial QA pass + the maintainer browser confirmation.
       Done means: every slice acceptance passes on Meta, and the
       submission runs 100% on Meta tooling. Unblocks: T-7 deploy.
       LIVE RE-RUN DONE 2026-10-27 (evidence below); adversarial QA
-      pass + Pintu browser confirmation still open (parent steps).
+      pass + the maintainer browser confirmation still open (parent steps).
       Live evidence: "React Query vs SWR" end to end on Meta —
       plan split, 6 sources (2 web-grounded), 6 claims 6/6 verified,
       provider meta / muse-spark-1.3; unit checks 12/12; backend tsc
@@ -142,7 +142,7 @@ against the Nov 4, 21:00 ET / Nov 5, 07:30 IST deadline).
       disclosed in UI + DESIGN.md as Meta summaries (not page
       quotes) and header copy corrected; report ID added to export;
       facts-match excerpts fixed (no unrelated excerpt shown);
-      grounding preserves all message texts. Re-QA + Pintu browser
+      grounding preserves all message texts. Re-QA + the maintainer browser
       confirmation still open (parent steps) — Slice 3 NOT closed.
 
 ## Slice 2 note
